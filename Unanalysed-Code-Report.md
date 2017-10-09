@@ -1,3 +1,5 @@
+## Description
+
 Generates a report showing the **delivered source code that has not been analyzed** by 
 comparing the Knowledge Base content to the deployment folder content. 
 
@@ -5,6 +7,9 @@ It also provides the language of that missed code and recommendations.
 
 [Documentation](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness)
 
+## In what situation should you install this extension?
+
+Always.
 ## Usage
 
 - Install on a triplet
