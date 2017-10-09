@@ -103,6 +103,14 @@ Contact m.roger@castsoftware.com.
 
 You may also send a thank you if you find this useful.
 
+## CAST AIP compatibility
+
+All from 7.3.4
+
+## Supported DBMS servers
+
+CSS
+
 ## Changelog
 
 - list all files paths, for debug  
