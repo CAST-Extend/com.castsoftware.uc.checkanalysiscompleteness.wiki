@@ -1,5 +1,3 @@
-# Unanalysed Code Report
-
 Generates a report showing the **delivered source code that has not been analyzed** by 
 comparing the Knowledge Base content to the deployment folder content. 
 
