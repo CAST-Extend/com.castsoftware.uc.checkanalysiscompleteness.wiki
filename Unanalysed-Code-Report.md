@@ -123,6 +123,10 @@ CSS
 - adding a summary
 - suggest Core analyser/UA/Extension
 
+0.2.1
+- exclude more files
+- better recognition of file type
+
 0.1.0
 - corrects percentage formula
 - corrects false root folder path due to files from jars (tld)
