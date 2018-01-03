@@ -118,24 +118,32 @@ CSS
 
 ## Changelog
 
-- list all files paths, for debug  
-- using https://github.com/faph/Common-Path for root discovery 
-- adding a summary
-- suggest Core analyser/UA/Extension
-
 0.2.1
 - exclude more files
 - better recognition of file type
 
-0.1.0
-- corrects percentage formula
-- corrects false root folder path due to files from jars (tld)
-- in case of combined install only :
-  - send the report by email if option is configured
-  - get the application root pathes from mngt   
+0.2.0
+- publish report in CAIP 8.3
+
+0.1.7
+- find the most specific package to add the file to
+
+0.1.6
+- adding some useless files issued from users experience
+- correction of an issue with magic
+- replace 'recommendation' by 'information' "can be analysed with ..."
+
+0.1.5
+- corrects false positives on :
+  - un analysed and extracted schemas
+  - c++ headers files
+
+0.1.4
+- better report
+- objective-c
+- XML framework
 
 0.1.3
-
 - add the CMS package name when available
 - correct '/' in report path
 - add a Debug sheet in report
@@ -147,35 +155,24 @@ CSS
 - corrects a bug due to xls crashing magic (skipping those files)
 - use latest api to avoid external file issue 
 
-0.1.4
+0.1.1
+- list all files paths, for debug  
+- using https://github.com/faph/Common-Path for root discovery 
+- adding a summary
+- suggest Core analyser/UA/Extension
 
-- better report
-- objective-c
-- XML framework
-
-0.1.5
-
-- corrects false positives on :
-  - un analysed and extracted schemas
-  - c++ headers files
-
-0.1.6
-
-- adding some useless files issued from users experience
-- correction of an issue with magic
-- replace 'recommendation' by 'information' "can be analysed with ..."
-
-0.1.7
-
-- find the most specific package to add the file to
+0.1.0
+- corrects percentage formula
+- corrects false root folder path due to files from jars (tld)
+- in case of combined install only :
+  - send the report by email if option is configured
+  - get the application root pathes from mngt   
 
 
 ## Todos
 
-
 - detect presence of SQL in xml
 - have error message of file.exe somewhere...
-
 
 ## Problems
 
