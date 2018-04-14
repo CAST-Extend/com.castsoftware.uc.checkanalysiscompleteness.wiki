@@ -50,6 +50,10 @@ Due to the 'systematic' nature of this extension, the result still need human in
 Files that you have not selected 'on purpose' will still be presented here (unit tests, external code, etc...) 
 
 The language list contains more than 200 different 'languages'.
+
+### Delta with previous report
+
+The report contains a tab 'New Files Not Analyzed' that list the new unanalysed files from the previous report.
  
 ### Java framework suspicion
 
@@ -167,6 +171,13 @@ CSS
 - in case of combined install only :
   - send the report by email if option is configured
   - get the application root pathes from mngt   
+
+0.3.0
+
+- exclude .git folders
+- exclude PUBLIC schema (oracle)
+- delta feature : New Files Not Analyzed
+- corrects an issue on javascript
 
 
 ## Todos
