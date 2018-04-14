@@ -1,4 +1,4 @@
-## Description
+# Unanalysed Code Report
 
 Generates a report showing the **delivered source code that has not been analyzed** by 
 comparing the Knowledge Base content to the deployment folder content. 
@@ -7,9 +7,6 @@ It also provides the language of that missed code and recommendations.
 
 [Documentation](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness)
 
-## In what situation should you install this extension?
-
-Always.
 ## Usage
 
 - Install on a triplet
@@ -33,8 +30,8 @@ Always.
     Generated report C:\Users\mro\AppData\Local\Temp\CAST\CAST\8.1\LISA\1a4ad8521e3a436db4ea149f2d49e6d1\completeness_report.xlsx
     
   - the report is named  *completeness_report.xlsx* and is located in the LISA folder of your application
-
-![The log file containing the path](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness/blob/master/report.png)
+  
+![The log file containing the path](/report.png)
 
 
 ## Features
@@ -50,6 +47,11 @@ Due to the 'systematic' nature of this extension, the result still need human in
 Files that you have not selected 'on purpose' will still be presented here (unit tests, external code, etc...) 
 
 The language list contains more than 200 different 'languages'.
+
+### Delta with previous report
+
+The report contains a tab 'New Files Not Analyzed' that list the new unanalysed files from the previous report.
+
  
 ### Java framework suspicion
 
@@ -108,54 +110,8 @@ Contact m.roger@castsoftware.com.
 
 You may also send a thank you if you find this useful.
 
-## CAST AIP compatibility
-
-All from 7.3.4
-
-## Supported DBMS servers
-
-CSS
-
 ## Changelog
 
-0.2.1
-- exclude more files
-- better recognition of file type
-
-0.2.0
-- publish report in CAIP 8.3
-
-0.1.7
-- find the most specific package to add the file to
-
-0.1.6
-- adding some useless files issued from users experience
-- correction of an issue with magic
-- replace 'recommendation' by 'information' "can be analysed with ..."
-
-0.1.5
-- corrects false positives on :
-  - un analysed and extracted schemas
-  - c++ headers files
-
-0.1.4
-- better report
-- objective-c
-- XML framework
-
-0.1.3
-- add the CMS package name when available
-- correct '/' in report path
-- add a Debug sheet in report
-    - CAIP version
-    - plugins version
-    - root pathes found
-    - heuristic used
-    - limit reached 
-- corrects a bug due to xls crashing magic (skipping those files)
-- use latest api to avoid external file issue 
-
-0.1.1
 - list all files paths, for debug  
 - using https://github.com/faph/Common-Path for root discovery 
 - adding a summary
@@ -168,11 +124,59 @@ CSS
   - send the report by email if option is configured
   - get the application root pathes from mngt   
 
+0.1.3
+
+- add the CMS package name when available
+- correct '/' in report path
+- add a Debug sheet in report
+    - CAIP version
+    - plugins version
+    - root pathes found
+    - heuristic used
+    - limit reached 
+- corrects a bug due to xls crashing magic (skipping those files)
+- use latest api to avoid external file issue 
+
+0.1.4
+
+- better report
+- objective-c
+- XML framework
+
+0.1.5
+
+- corrects false positives on :
+  - un analysed and extracted schemas
+  - c++ headers files
+
+0.1.6
+
+- adding some useless files issued from users experience
+- correction of an issue with magic
+- replace 'recommendation' by 'information' "can be analysed with ..."
+
+0.1.7
+
+- find the most specific package to add the file to
+
+0.2.3
+
+- repair broken report publishing
+
+0.3.0
+
+- exclude .git folders
+- exclude PUBLIC schema (oracle)
+- delta feature : New Files Not Analyzed
+- corrects an issue on javascript
+
 
 ## Todos
 
+
 - detect presence of SQL in xml
 - have error message of file.exe somewhere...
+
 
 ## Problems
 
