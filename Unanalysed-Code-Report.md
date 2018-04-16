@@ -122,6 +122,13 @@ CSS
 
 ## Changelog
 
+0.3.0
+
+- exclude .git folders
+- exclude PUBLIC schema (oracle)
+- delta feature : New Files Not Analyzed
+- corrects an issue on javascript
+
 0.2.1
 - exclude more files
 - better recognition of file type
@@ -171,13 +178,6 @@ CSS
 - in case of combined install only :
   - send the report by email if option is configured
   - get the application root pathes from mngt   
-
-0.3.0
-
-- exclude .git folders
-- exclude PUBLIC schema (oracle)
-- delta feature : New Files Not Analyzed
-- corrects an issue on javascript
 
 
 ## Todos
