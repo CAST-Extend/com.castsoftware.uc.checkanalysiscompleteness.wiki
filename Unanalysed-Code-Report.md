@@ -122,6 +122,11 @@ CSS
 
 ## Changelog
 
+0.4.0
+
+- more exclusion
+- more languages detected
+
 0.3.0
 
 - exclude .git folders
