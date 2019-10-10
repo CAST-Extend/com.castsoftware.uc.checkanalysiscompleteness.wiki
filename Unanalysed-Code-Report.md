@@ -122,6 +122,12 @@ CSS
 
 ## Changelog
 
+0.5.0
+- percentage of new unanalysed files
+- more exclusions (public schemas, nodes modules)
+- more recommendations
+
+
 0.4.0
 
 - more exclusion
