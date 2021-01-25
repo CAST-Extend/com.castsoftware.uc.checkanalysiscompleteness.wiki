@@ -122,6 +122,9 @@ CSS
 
 ## Changelog
 
+0.5.1
+- resistance to random magic bug
+
 0.5.0
 - percentage of new unanalysed files
 - more exclusions (public schemas, nodes modules)
